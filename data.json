@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 04:43",
-  "total_count": 1813,
+  "updated_at": "2026-11-29 03:34",
+  "total_count": 1810,
   "new_count": 0,
   "properties": [
     {
@@ -36202,66 +36202,6 @@
       "regulated": false,
       "lat": 37.64541802235419,
       "lon": 127.01855106811985
-    },
-    {
-      "name": "현대",
-      "region": "서울 중랑구",
-      "dong": "면목동",
-      "area_m2": 84.81,
-      "area_py": 25.7,
-      "price": 85000,
-      "price_per_py": 3307,
-      "floor": 11,
-      "built_year": 1994,
-      "households": 0,
-      "station": "양정",
-      "line": "경의중앙선",
-      "walk_min": 43,
-      "trade_date": "2026-08-30",
-      "link": "https://m.land.naver.com/search/result/%EB%A9%B4%EB%AA%A9%EB%8F%99%20%ED%98%84%EB%8C%80",
-      "regulated": false,
-      "lat": 37.57625784429658,
-      "lon": 127.08978501857523
-    },
-    {
-      "name": "아름마을삼성",
-      "region": "경기 구리시",
-      "dong": "인창동",
-      "area_m2": 84.9506,
-      "area_py": 25.7,
-      "price": 76000,
-      "price_per_py": 2957,
-      "floor": 9,
-      "built_year": 2000,
-      "households": 0,
-      "station": "구리",
-      "line": "경의중앙선",
-      "walk_min": 28,
-      "trade_date": "2026-08-30",
-      "link": "https://m.land.naver.com/search/result/%EC%9D%B8%EC%B0%BD%EB%8F%99%20%EC%95%84%EB%A6%84%EB%A7%88%EC%9D%84%EC%82%BC%EC%84%B1",
-      "regulated": false,
-      "lat": 37.611152817783214,
-      "lon": 127.13235973497781
-    },
-    {
-      "name": "창동주공4단지",
-      "region": "서울 도봉구",
-      "dong": "창동",
-      "area_m2": 49.94,
-      "area_py": 15.1,
-      "price": 59500,
-      "price_per_py": 3940,
-      "floor": 15,
-      "built_year": 1991,
-      "households": 0,
-      "station": "양정",
-      "line": "경의중앙선",
-      "walk_min": 135,
-      "trade_date": "2026-08-30",
-      "link": "https://m.land.naver.com/search/result/%EC%B0%BD%EB%8F%99%20%EC%B0%BD%EB%8F%99%EC%A3%BC%EA%B3%B54%EB%8B%A8%EC%A7%80",
-      "regulated": false,
-      "lat": 37.64472964691871,
-      "lon": 127.04757151459634
     }
   ]
 }
