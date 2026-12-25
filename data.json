@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 02:28",
-  "total_count": 1725,
-  "new_count": 22,
+  "updated_at": "2026-12-26 02:26",
+  "total_count": 1723,
+  "new_count": 0,
   "properties": [
     {
       "name": "창동한승미메이드",
@@ -34462,46 +34462,6 @@
       "regulated": false,
       "lat": 37.5783649350145,
       "lon": 127.081555062578
-    },
-    {
-      "name": "구리갈매스타힐스",
-      "region": "경기 구리시",
-      "dong": "갈매동",
-      "area_m2": 74.98,
-      "area_py": 22.7,
-      "price": 71000,
-      "price_per_py": 3128,
-      "floor": 8,
-      "built_year": 2017,
-      "households": 0,
-      "station": "구리",
-      "line": "경의중앙선",
-      "walk_min": 63,
-      "trade_date": "2026-09-26",
-      "link": "https://m.land.naver.com/search/result/%EA%B0%88%EB%A7%A4%EB%8F%99%20%EA%B5%AC%EB%A6%AC%EA%B0%88%EB%A7%A4%EC%8A%A4%ED%83%80%ED%9E%90%EC%8A%A4",
-      "regulated": false,
-      "lat": 37.6302430722759,
-      "lon": 127.11867570785
-    },
-    {
-      "name": "한신",
-      "region": "서울 도봉구",
-      "dong": "도봉동",
-      "area_m2": 84.94,
-      "area_py": 25.7,
-      "price": 66500,
-      "price_per_py": 2588,
-      "floor": 11,
-      "built_year": 1995,
-      "households": 0,
-      "station": "구리",
-      "line": "경의중앙선",
-      "walk_min": 191,
-      "trade_date": "2026-09-26",
-      "link": "https://m.land.naver.com/search/result/%EB%8F%84%EB%B4%89%EB%8F%99%20%ED%95%9C%EC%8B%A0",
-      "regulated": false,
-      "lat": 37.68669283179385,
-      "lon": 127.04754842018184
     }
   ]
 }
